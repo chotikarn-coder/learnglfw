@@ -3,6 +3,7 @@ CCFLAGS = -v1
 INCLUDE = -IC:\\tools\\dm\\stlport\\stlport -I.\\include
 LIBS = .\\lib\\glfw3.lib winmm.lib wsock32.lib ws2_32.lib
 
+# SRC = unsigned
 
 SRC = main
 all: glad.obj glfw3.dll $(SRC).exe
